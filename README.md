@@ -18,7 +18,7 @@ Este projeto é um script em Python que automatiza uma sequencia de tarefas wind
   - Bibliotecas padrão
 
   Como executar:
-  - clone o repositorio com : git clone
+  - clone o repositorio com : git clone https://github.com/Camila-Ladanha/automacao-pyautogui.git
   - instale as dependencias
   - executa do script
 
