@@ -1,6 +1,6 @@
 # automacao-pyautogui
 
-Este projeto é um script em Python que automatiza uma sequencia de tarefas windows. 
+Este projeto é um script em Python que automatiza uma sequência de tarefas windows. 
 
 - O que ela realiza?
 - abre o bloco de notas pelo comando Win+R
